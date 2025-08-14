@@ -1,0 +1,2 @@
+rootProject.name = 'WavePOV'
+include ':app'

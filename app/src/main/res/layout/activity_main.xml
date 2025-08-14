@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#000000"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/messageInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="ENTER MESSAGE"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#888888"
+        android:inputType="textCapCharacters"
+        android:maxLines="1" />
+
+    <TextView
+        android:id="@+id/fpsLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="FPS: 15"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="12dp" />
+
+    <SeekBar
+        android:id="@+id/fpsSeek"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="29" />
+
+    <Button
+        android:id="@+id/startButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="START"
+        android:layout_marginTop="12dp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="8dp" />
+
+    <com.example.wavepov.PovView
+        android:id="@+id/povView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>
